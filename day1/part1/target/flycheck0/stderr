@@ -1,0 +1,3 @@
+    Blocking waiting for file lock on build directory
+    Checking day1 v0.1.0 (/Users/antoineask/Documents/probe/advent-of-rust/day1)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.67s
